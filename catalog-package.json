@@ -1,0 +1,34 @@
+{
+  "manifest": {
+    "schema_version": 2,
+    "slug": "mybb-cli",
+    "name": "MyBB CLI",
+    "description": "Command-line administration for MyBB.",
+    "authors": [
+      "MyBB Resources"
+    ],
+    "license": "MIT",
+    "source": {
+      "type": "original"
+    },
+    "requirements": {
+      "mybb": ">=1.8.41 <1.9.0",
+      "php": ">=8.2",
+      "packages": {
+        "mybb-tooling-core": ">=0.1.0 <1.0.0"
+      }
+    },
+    "uninstall": {
+      "remove_owned_files": true,
+      "preserve_user_data": true
+    }
+  },
+  "files": [
+    {
+      "source": "bin/mybb",
+      "destination": "inc/plugins/data/mybb-tooling/bin/mybb",
+      "executable": true,
+      "role": "other"
+    }
+  ]
+}
