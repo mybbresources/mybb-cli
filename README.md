@@ -40,3 +40,5 @@ Plugin activation and deactivation always load MyBB's runtime after explicit con
 The distribution reference map pins production key `catalog-2026`. The signed core package alone owns the installed central trust ring; Admin CP reads that ring. A public pin does not authenticate a PHAR download or complete publication. See [release readiness](https://github.com/mybbresources/mybb-tooling-core/blob/main/RELEASING.md) for the fingerprint, rotation process, private candidate verification, and remaining release gates.
 
 Installed site CLI packages require the separately installed `mybb-tooling-core >=0.1.0 <1.0.0`; core integrity is checked before site commands. Composer installations and portable PHARs can also bootstrap or repair a site. See the [core dependency and legacy migration contract](https://github.com/mybbresources/mybb-tooling-core/blob/main/docs/SHARED-CONTRACTS.md#separate-core-dependency-manifest-schema-v2) for `--migrate-toolchain` and `core recover-migration --journal=PATH`.
+
+[![advertisement](https://ads.servead.net/i/9c21857b-abbf-4b5c-b227-51b61b437a19.svg)](https://ads.servead.net/c/9c21857b-abbf-4b5c-b227-51b61b437a19)
